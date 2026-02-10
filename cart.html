@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - BrightSpot Lighting Solution</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.jpg">
+    <!-- Add this line after other script tags -->
+<script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <!-- Floating Contact Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:2349124552978" class="floating-btn call-btn">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/2348103769212" target="_blank" class="floating-btn whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="BrightSpot Lighting Solution Logo">
+                    <span>BrightSpot Lighting Solution</span>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="cart.html" class="nav-link active cart-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link admin-btn">Admin</a>
+                    </li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Your Shopping Cart</h1>
+            <p>Review your items and complete your order</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="cart-container">
+                <!-- Cart Items -->
+                <div class="cart-items" id="cart-items">
+                    <div class="cart-empty" id="empty-cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h3>Your cart is empty</h3>
+                        <p>Add some products from our collection</p>
+                        <a href="products.html" class="btn">Browse Products</a>
+                    </div>
+                    <!-- Cart items will be loaded here -->
+                </div>
+                
+                <!-- Cart Summary -->
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+                    
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="subtotal">₦0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span>₦0.00</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span id="total">₦0.00</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-checkout" id="place-order">
+                        <i class="fab fa-whatsapp"></i> Place Order via WhatsApp
+                    </button>
+                    
+                    <p class="order-note">
+                        <i class="fas fa-info-circle"></i> Your order will be sent to our WhatsApp (+234 810 376 9212) for processing
+                    </p>
+                    
+                    <a href="products.html" class="continue-shopping">
+                        <i class="fas fa-arrow-left"></i> Continue Shopping
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="images/logo.jpg" alt="BrightSpot Lighting Solution Logo">
+                        <span>BrightSpot Lighting Solution</span>
+                    </div>
+                    <p class="motto">Luxury lighting for modern living</p>
+                    <p>Crystal chandeliers, Nordic lights, pendant lights, wall brackets, switches & sockets</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Alaba international market, Ojo, Lagos, Nigeria</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:2349124552978">+234 912 455 2978</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/2348103769212" target="_blank">+234 810 376 9212</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:chidibright212@gmail.com">chidibright212@gmail.com</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://instagram.com/brightspot_lighting_solution" target="_blank">
+                            <i class="fab fa-instagram"></i> @brightspot_lighting_solution
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61577312726087&ref=PROFILE_EDIT_xav_ig_profile_page_web#" target="_blank">
+                            <i class="fab fa-facebook"></i> BrightSpot Lighting Solution
+                        </a>
+                    </div>
+                    <p class="copyright">
+                        &copy; 2024 BrightSpot Lighting Solution. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

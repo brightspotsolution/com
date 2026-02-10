@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightSpot Lighting Solution - Luxury Lighting & Chandeliers</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.jpg">
+    <!-- Add this line after other script tags -->
+<script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <!-- Floating Contact Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:2349124552978" class="floating-btn call-btn">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/2348103769212" target="_blank" class="floating-btn whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="BrightSpot Lighting Solution Logo">
+                    <span>BrightSpot Lighting Solution</span>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="cart.html" class="nav-link cart-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link admin-btn">Admin</a>
+                    </li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slideshow">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h1>Luxury Lighting for Elegant Spaces</h1>
+                    <p>Dealers in crystal chandeliers, Nordic lights, wall brackets, switches & sockets</p>
+                    <a href="products.html" class="btn">Shop Now</a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Crystal Chandeliers & Statement Pieces</h1>
+                    <p>Make every room shine with premium designs</p>
+                    <a href="products.html" class="btn">Explore Products</a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Nordic & Pendant Lights</h1>
+                    <p>Minimal, modern, and timeless lighting styles</p>
+                    <a href="about.html" class="btn">Learn More</a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Trusted Lighting Experts</h1>
+                    <p>Quality fixtures for homes, offices, and showrooms</p>
+                    <a href="#mission" class="btn">Our Mission</a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Complete Lighting Solutions</h1>
+                    <p>From switches to sockets, we deliver the details</p>
+                    <a href="products.html" class="btn">View Collection</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Introduction Section -->
+        <section class="intro-section">
+            <div class="container">
+                <div class="intro-content">
+                    <div class="intro-text">
+                        <h2>Welcome to BrightSpot Lighting Solution</h2>
+                        <p class="motto">Luxury lighting for modern living</p>
+                        <p>We are dealers in all kinds of lighting such as crystal chandeliers, Nordic lights, wall brackets, switches & sockets, and more. Our showroom features premium fixtures that elevate both classic and contemporary spaces.</p>
+                        <p>Visit us at Alaba international market, Ojo, Lagos, Nigeria for curated lighting pieces, expert guidance, and reliable after-sales support.</p>
+                        
+                        <div class="stats">
+                            <div class="stat-item">
+                                <h3>Luxury</h3>
+                                <p>Lighting Collection</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>Wide Range</h3>
+                                <p>Fixtures & Accessories</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>Expert</h3>
+                                <p>Guidance & Support</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="intro-image">
+                        <img src="images/logo.jpg" alt="Luxury Lighting Products">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Preview -->
+        <section class="featured-products">
+            <div class="container">
+                <h2>Our Featured Products</h2>
+                <p class="section-subtitle">Discover our best-selling lighting pieces</p>
+                
+                <div class="products-grid" id="featured-products">
+                    <!-- Products will be loaded from JavaScript -->
+                </div>
+                
+                <div class="text-center">
+                    <a href="products.html" class="btn">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="mission-section" id="mission">
+            <div class="container">
+                <div class="mission-content">
+                    <div class="mission-text">
+                        <h2>Our Mission</h2>
+                        <p>At BrightSpot Lighting Solution, our mission is to provide luxury lighting and crystal chandeliers that elevate every space. We source premium fixtures and accessories that match modern and classic interiors.</p>
+                        <p>Located at Alaba international market, Ojo, Lagos, Nigeria, we serve homeowners, designers, and contractors with reliable products and service.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="images/logo.jpg" alt="BrightSpot Lighting Solution Logo">
+                        <span>BrightSpot Lighting Solution</span>
+                    </div>
+                    <p class="motto">Luxury lighting for modern living</p>
+                    <p>Crystal chandeliers, Nordic lights, pendant lights, wall brackets, switches & sockets</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Alaba international market, Ojo, Lagos, Nigeria</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:2349124552978">+234 912 455 2978</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/2348103769212" target="_blank">+234 810 376 9212</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:chidibright212@gmail.com">chidibright212@gmail.com</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://instagram.com/brightspot_lighting_solution" target="_blank">
+                            <i class="fab fa-instagram"></i> @brightspot_lighting_solution
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61577312726087&ref=PROFILE_EDIT_xav_ig_profile_page_web#" target="_blank">
+                            <i class="fab fa-facebook"></i> BrightSpot Lighting Solution
+                        </a>
+                    </div>
+                    <p class="copyright">
+                        &copy; 2024 BrightSpot Lighting Solution. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
